@@ -1,4 +1,4 @@
-# Haeven Project
+# Name of the project
 <!-- 
 High level description of the project and eventually link to specific and useful documents. Feel free to modify this page as needed.
 -->
