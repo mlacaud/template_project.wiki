@@ -3,15 +3,7 @@
 <!-- toc -->
 
 - [User Requirements](#user-requirements)
-    + [Global Authentication](#global-authentication)
-    + [Box Authentication](#box-authentication)
-    + [Watching videos](#watching-videos)
-    + [Sharing videos](#sharing-videos)
-    + [Hosting videos](#hosting-videos)
 - [System Requirements](#system-requirements)
-    + [Central server](#central-server)
-    + [Box server](#box-server)
-    + [Application](#application)
 - [Functionnal Requirements](#functionnal-requirements)
 - [Planning Requirements](#planning-requirements)
 

@@ -6,9 +6,6 @@ High level description of the project and eventually link to specific and useful
 <!-- toc -->
 
 - [Description](#description)
-  * [A distributed platform](#a-distributed-platform)
-  * [Innovative data delivery and privacy features](#innovative-data-delivery-and-privacy-features)
-  * [User interface](#user-interface)
 - [Additional Informations](#additional-informations)
 
 <!-- tocstop -->
